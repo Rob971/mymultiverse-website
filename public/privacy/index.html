@@ -60,10 +60,15 @@
           <li><strong>Website usage</strong> — standard server and hosting logs (IP address, browser type, pages visited) when you browse mymultiverse.app.</li>
         </ul>
         <p>
-          <strong>Local AI assistant:</strong> Ammò’s nutrition assistant runs <em>on your device</em>
-          using local logic. We do not send your AI questions to a third-party generative-AI API as
-          part of the shipped assistant. Household grocery and meal data you choose to sync is
-          stored as described below.
+          <strong>AI assistant:</strong> When you use Ammò’s nutrition assistant, the text of your
+          question or request (for example dietary preferences or ingredients you type), the app
+          language, and any meal-plan context the request includes are sent through our Supabase
+          server function to Google’s Gemini API to generate a response. Requests require you to be
+          signed in and are counted against daily usage limits tied to your account. Our function
+          does not log prompts or responses; Google processes them under its own terms. Some
+          assistant modes fall back to simple on-device rules if the request fails. Please do not
+          enter information you do not want sent to Google. Household grocery and meal data you
+          choose to sync is stored as described below.
         </p>
 
         <h2>3. How we use data</h2>
@@ -88,6 +93,7 @@
         <p>We use trusted providers to run the Service, including:</p>
         <ul>
           <li><strong>Supabase</strong> — authentication, database, realtime sync, and server functions (project hosted at <code>ammo.mymultiverse.app</code>).</li>
+          <li><strong>Google (Gemini API)</strong> — generates responses for the AI nutrition assistant from the requests you submit.</li>
           <li><strong>Google Firebase</strong> — Crashlytics and push messaging on Android where enabled.</li>
           <li><strong>Apple Push Notification service</strong> — iOS notifications where enabled.</li>
           <li><strong>Resend</strong> (or equivalent) — transactional invite email delivery.</li>
