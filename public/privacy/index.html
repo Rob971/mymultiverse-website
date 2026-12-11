@@ -57,6 +57,7 @@
           <li><strong>Invite data</strong> — email addresses you invite, invite tokens, and delivery status for household invitations.</li>
           <li><strong>Device data</strong> — push notification tokens (FCM/APNs) when you enable notifications; basic device/platform type for delivery.</li>
           <li><strong>Diagnostics</strong> — on Android builds with Firebase configured, crash reports and technical logs via Firebase Crashlytics (no grocery or meal content in crash payloads by design).</li>
+          <li><strong>Aggregate usage</strong> — from the household metadata above we derive household-level weekly activity (whether a meal plan and a grocery list were edited in a given week). This uses timestamps only: no grocery or meal content, and no individual member identifiers.</li>
           <li><strong>Website usage</strong> — standard server and hosting logs (IP address, browser type, pages visited) when you browse mymultiverse.app.</li>
         </ul>
         <p>
@@ -76,7 +77,7 @@
           <li>Provide and operate the Service (account, household collaboration, sync).</li>
           <li>Send transactional messages (e.g. household invite emails).</li>
           <li>Deliver push notifications you opt into (e.g. invites).</li>
-          <li>Maintain security, prevent abuse, and fix crashes.</li>
+          <li>Maintain security, prevent abuse, fix crashes, and understand product usage in aggregate.</li>
           <li>Comply with legal obligations.</li>
         </ul>
         <p>We do not sell your personal data.</p>
@@ -84,7 +85,7 @@
         <h2>4. Legal bases (EEA / UK users)</h2>
         <ul>
           <li><strong>Contract</strong> — to provide Ammò when you create an account and join a household.</li>
-          <li><strong>Legitimate interests</strong> — security, fraud prevention, and improving reliability (balanced against your rights).</li>
+          <li><strong>Legitimate interests</strong> — security, fraud prevention, and improving reliability and understanding aggregate product usage (balanced against your rights).</li>
           <li><strong>Consent</strong> — where required for optional features (e.g. push notifications); you may withdraw consent in device settings.</li>
           <li><strong>Legal obligation</strong> — when law requires retention or disclosure.</li>
         </ul>
